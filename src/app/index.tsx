@@ -13,7 +13,7 @@ export default function App(){
                   accessibilityIgnoresInvertColors
            />
          <ScrollView style={styles.scroll} keyboardShouldPersistTaps={"handled"}>
-           <SafeAreaProvider>
+           <SafeAreaProvider style={styles.container}>
                 <View>
                     <Text>Los mejores juegos no terminan cuando apagas la consola.</Text>
                 </View>
@@ -42,6 +42,12 @@ const styles = StyleSheet.create({
     },
     scroll:{
       flexGrow:1,
+    },
+    container:{
+      flex:1,
+      padding:16,
+      justifyContent:'center',
+      gap:32,
     },
 
 });
